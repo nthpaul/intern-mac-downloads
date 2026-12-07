@@ -5,14 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Intern</title>
         <item>
             <title>0.2.4</title>
-            <pubDate>Mon, 07 Dec 2026 10:48:45 -0500</pubDate>
-            <sparkle:version>199</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 10:57:42 -0500</pubDate>
+            <sparkle:version>200</sparkle:version>
             <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/nthpaul/intern-mac-downloads/releases/download/v0.2.4-199/Intern-0.2.4-199.dmg" length="84131247" type="application/octet-stream" sparkle:edSignature="WtiH1ls9F3TIDHRx/mgmLmu5llGT9R6/VrBONW5/VJKLD4ESQXaYcfe1tAaohKL1lSsx1Bg1glqO6driheqIBw=="></enclosure>
+            <enclosure url="https://github.com/nthpaul/intern-mac-downloads/releases/download/v0.2.4-200/Intern-0.2.4-200.dmg" length="85317548" type="application/octet-stream" sparkle:edSignature="jyQiTXJFRugPerhTd8HIUrCCUqay7liOvjc9X2fuu/gX9i2u7Z9c2XyQO8/fyc6sN3MAqSDLgtBRwlefgMgjAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D1IhgIJTf/qO6Ki6v7qmoPrvaW74fprM8HbuPf7VE2cd0vIGtBEOqqScTos9oj0Zgz4coofmXNqbNKxZlAp6Bg==
+edSignature: PpJLXUd+Z6XVvk0tR7Ecu0kVmjHJ/SLM2GOB5mO5HBh1P+V8CPG8Xy1MOIoSYYYXMQ2JKoD22bFYMhelLzyxCw==
 length: 1059
 -->
